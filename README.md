@@ -37,3 +37,11 @@
 2. Implement InitiAllApplications.xaml and CloseAllApplicatoins.xaml workflows, linking them in the Config.xlsx fields
 3. Implement GetTransactionData.xaml and SetTransactionStatus.xaml according to the transaction type being used (Orchestrator queues by default)
 4. Implement Process.xaml workflow and invoke other workflows related to the process being automated
+
+
+<!-- thanhduykx-authorship -->
+## Authorship & Copyright
+
+**Thanh Duy-Steve Author** · [@thanhduykx](https://github.com/thanhduykx)
+
+Attribution and copyright information for original contributions is available in [AUTHORSHIP.md](AUTHORSHIP.md).
